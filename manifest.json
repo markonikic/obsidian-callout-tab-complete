@@ -1,0 +1,10 @@
+{
+  "id": "callout-autocomplete",
+  "name": "Callout Autocomplete",
+  "version": "1.2.0",
+  "minAppVersion": "1.0.0",
+  "description": "Inline autocomplete for callout types inside > [! blocks. Auto-discovers custom callouts from your enabled CSS snippets.",
+  "author": "Marko",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
